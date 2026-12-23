@@ -18,7 +18,7 @@ client = ZaikanClient(api_key=os.environ.get("ZAIKAN_API_KEY"))
 
 # 1. Estimate credits before spending (public & free)
 quote = client.estimate({
-    "model_id": "video/v41",
+    "model_id": "video/v02",
     "resolution": "720p",
     "duration_sec": 4,
     "aspect_ratio": "16:9",
@@ -27,7 +27,7 @@ print("Estimated credits:", quote["credits"])
 
 # 2. Compare multiple video models at once
 batch = client.estimate_batch([
-    {"model_id": "video/v41", "resolution": "720p", "duration_sec": 15},
+    {"model_id": "video/v02", "resolution": "720p", "duration_sec": 15},
     {"model_id": "video/v01", "resolution": "720p", "duration_sec": 15},
 ])
 print(batch["prices"])

@@ -16,7 +16,7 @@ client = ZaikanClient(api_key=os.environ.get("ZAIKAN_API_KEY"))
 
 # 1. 先询价（免鉴权、不扣点）
 quote = client.estimate({
-    "model_id": "video/v41",
+    "model_id": "video/v02",
     "resolution": "720p",
     "duration_sec": 4,
     "aspect_ratio": "16:9",
